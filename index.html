@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub - Sistem de Control al Versiunilor</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: #0a66c2;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #e1eaf4;
+      padding: 10px 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0a66c2;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #0a66c2;
+      border-bottom: 2px solid #0a66c2;
+      padding-bottom: 5px;
+    }
+
+    .car-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .car {
+      background: #fafafa;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .car:hover {
+      transform: scale(1.05);
+    }
+
+    .car img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .car-info {
+      text-align: center;
+      padding: 10px;
+    }
+
+    button {
+      background: #0a66c2;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #084a8a;
+    }
+
+    footer {
+      text-align: center;
+      background: #0a66c2;
+      color: white;
+      padding: 10px;
+      margin-top: 30px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GitHub - Sistem de Control al Versiunilor</h1>
+    <p>Colaborare, Versionare și Management de Cod</p>
+  </header>
+
+  <nav>
+    <a href="#despre">Despre GitHub</a>
+    <a href="#caracteristici">Caracteristici</a>
+    <a href="#echipa">Echipa GitHub</a>
+  </nav>
+
+  <div class="container" id="despre">
+    <section>
+      <h2>1. Ce este GitHub?</h2>
+      <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo" style="width: 200px; display: block; margin: 20px auto;">
+      <p><strong>GitHub</strong> este cea mai mare platformă de dezvoltare software din lume, găzduind peste 200 de milioane de repository-uri. Fondată în 2008, GitHub a revolutionat modul în care programatorii colaborează și dezvoltă software.</p>
+      <p>Platforma oferă toate uneltele necesare pentru gestionarea codului sursă, colaborare în echipă și automatizarea procesului de dezvoltare software.</p>
+    </section>
+
+    <section>
+      <h2>2. Funcționalități principale</h2>
+      <ul>
+        <li>Repository-uri publice și private pentru cod</li>
+        <li>Sistem avansat de control al versiunilor</li>
+        <li>Instrumente de colaborare (Issues, Pull Requests)</li>
+        <li>GitHub Actions pentru CI/CD</li>
+        <li>GitHub Pages pentru hostare gratuită</li>
+        <li>Protecție și securitate a codului</li>
+      </ul>
+      
+      <h3>2.1 Comenzi Git esențiale</h3>
+      <div style="background: #f5f5f5; padding: 15px; border-radius: 5px; margin: 15px 0;">
+        <code>
+          <p><strong>git init</strong> - Inițializează un repository nou</p>
+          <p><strong>git clone</strong> - Clonează un repository existent</p>
+          <p><strong>git add</strong> - Adaugă fișiere în staging</p>
+          <p><strong>git commit</strong> - Salvează modificările în repository</p>
+          <p><strong>git push</strong> - Încarcă modificările pe GitHub</p>
+          <p><strong>git pull</strong> - Descarcă ultimele modificări</p>
+        </code>
+      </div>
+
+      <h3>2.2 Beneficii pentru dezvoltatori</h3>
+      <div style="margin: 15px 0;">
+        <p><strong>1. Versionare:</strong> Păstrează istoricul complet al modificărilor și permite revenirea la orice versiune anterioară.</p>
+        <p><strong>2. Colaborare:</strong> Permite mai multor dezvoltatori să lucreze simultan pe același proiect fără conflicte.</p>
+        <p><strong>3. Back-up:</strong> Toate datele sunt stocate în cloud, asigurând că nu se pierde niciun cod.</p>
+        <p><strong>4. Review:</strong> Sistem avansat de review al codului prin Pull Requests.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="container" id="caracteristici">
+    <section>
+      <h2>3. Caracteristici Avansate GitHub</h2>
+      <div style="margin-bottom: 30px;">
+        <h3>3.1 Instrumente de Colaborare</h3>
+        <p>GitHub oferă o suită completă de instrumente pentru colaborare eficientă în echipă:</p>
+        <ul>
+          <li><strong>Issues:</strong> Sistem de tracking pentru bug-uri și feature requests</li>
+          <li><strong>Projects:</strong> Management de proiect integrat cu Kanban boards</li>
+          <li><strong>Discussions:</strong> Forum pentru discuții și Q&A în comunitate</li>
+          <li><strong>Wiki:</strong> Documentație colaborativă pentru proiecte</li>
+        </ul>
+      </div>
+      
+      <div class="feature-gallery">
+        <div class="feature">
+          <img src="https://github.blog/wp-content/uploads/2020/12/102393310-07478b80-3f8d-11eb-84eb-392d555ebd29.png" alt="GitHub Actions" style="width: 100%; max-width: 400px; display: block; margin: 20px auto;">
+          <div class="feature-info">
+            <h3>GitHub Actions</h3>
+            <p>Automatizare și CI/CD integrate</p>
+            <ul style="text-align: left; margin-top: 10px;">
+              <li>Automatizare workflow-uri</li>
+              <li>Integrare continuă (CI)</li>
+              <li>Deployment continuu (CD)</li>
+              <li>Testare automată</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="feature">
+          <img src="https://github.blog/wp-content/uploads/2019/05/facebook-1200x630.png" alt="GitHub Security" style="width: 100%; max-width: 400px; display: block; margin: 20px auto;">
+          <div class="feature-info">
+            <h3>GitHub Security</h3>
+            <p>Protecție avansată a codului și dependency scanning</p>
+            <ul style="text-align: left; margin-top: 10px;">
+                <li>Scanare vulnerabilități</li>
+                <li>Alertă dependențe</li>
+                <li>Autentificare în doi pași</li>
+                <li>Criptare repository</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="feature">
+          <img src="https://github.blog/wp-content/uploads/2018/12/48201178-c85f5580-e317-11e8-9449-660c3c0519fe.png" alt="GitHub Collaboration" style="width: 100%; max-width: 400px; display: block; margin: 20px auto;">
+          <div class="feature-info">
+         
+  </div>
+
+  <div class="container" id="echipa">
+    <section>
+      <h2>4. Comunitatea și Echipa GitHub</h2>
+      <div style="margin-bottom: 20px;">
+        <h3>4.1 Echipa Principală</h3>
+        <p>GitHub are o echipă dedicată de profesioniști care lucrează constant la îmbunătățirea platformei:</p>
+        <ul>
+          <li>Dezvoltatori - Creează și mențin funcționalitățile platformei</li>
+          <li>Ingineri de Securitate - Asigură protecția codului și a datelor</li>
+          <li>Specialiști DevOps - Gestionează infrastructura și performanța</li>
+          <li>Designeri UX - Îmbunătățesc experiența utilizatorilor</li>
+        </ul>
+      </div>
+
+      <div style="margin-bottom: 20px;">
+        <h3>4.2 Comunitatea GitHub</h3>
+        <p>GitHub găzduiește o comunitate vibrantă de dezvoltatori:</p>
+        <ul>
+          <li>Peste 100 de milioane de dezvoltatori activi</li>
+          <li>Contribuții la proiecte open-source</li>
+          <li>Sharing de cunoștințe și cod</li>
+          <li>Networking și oportunități profesionale</li>
+        </ul>
+      </div>
+
+      <div style="margin-bottom: 20px;">
+        <h3>4.3 GitHub Education</h3>
+        <p>Program special pentru studenți și profesori:</p>
+        <ul>
+          <li>GitHub Pro gratuit pentru studenți</li>
+          <li>Resurse educaționale</li>
+          <li>Training și certificări</li>
+          <li>GitHub Campus Program pentru instituții</li>
+        </ul>
+      </div>
+
+      <div style="background: #f5f5f5; padding: 15px; border-radius: 5px; margin-top: 20px;">
+        <p><strong>Știați că?</strong> GitHub a fost achiziționat de Microsoft în 2018 pentru suma de 7.5 miliarde de dolari, continuând să fie lider în domeniul găzduirii și dezvoltării de cod. De atunci, platforma a crescut exponențial, adăugând numeroase funcționalități noi și îmbunătățind constant experiența utilizatorilor.</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 GitHub | Platformă de dezvoltare software colaborativă</p>
+  </footer>
+</body>
+</html>
